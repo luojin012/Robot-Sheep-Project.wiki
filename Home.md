@@ -11,4 +11,4 @@ Welcome to the Robot-Sheep-Project wiki!
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote3.jpg)3
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote4.jpg)4
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote5.jpg)5
-![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote6.jpg)6
+![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote06.jpg)6
