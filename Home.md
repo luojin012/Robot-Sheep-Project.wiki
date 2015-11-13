@@ -15,6 +15,5 @@ the Rsheep app and robot source code is here
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote1.jpg)1
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote2.jpg)2
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote3.jpg)3
-![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote4.jpg)4
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote5.jpg)5
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote06.jpg)6
