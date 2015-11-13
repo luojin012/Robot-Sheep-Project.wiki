@@ -1,4 +1,4 @@
-Welcome to the Robot-Sheep-Project wiki!
+make a movable telepresence robot：
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_1.jpg)
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_0.jpg)
@@ -8,6 +8,9 @@ Welcome to the Robot-Sheep-Project wiki!
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/car_sch.jpg)
 ### telepresence:
 ### with this RSheep robot,I can play with my daughter remotely in my company everyday noon.
+the Rsheep app and robot source code is here
+[Rsheep app](https://github.com/luojin012/Robot-Sheep-Project)
+
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote0.jpg)0
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote1.jpg)1
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote2.jpg)2
