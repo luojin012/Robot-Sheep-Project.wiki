@@ -1,7 +1,7 @@
-### Let's make a movable telepresence robot：
+##Let's make a movable telepresence robot：
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_3.jpg)
 
-1.Material list:
+### 1.Material list:
 
 we can buy all the following material from alibaba or taobao ...
 
@@ -16,10 +16,11 @@ we can buy all the following material from alibaba or taobao ...
 | abs board |  $0.80 |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/abs.jpg)  |
 | screws  | $0.20  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/ding.jpg)  |
 
-2.design the hardware board:
+### 2.design the hardware board:
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/car_sch.jpg)
 
+### 3.install the Rsheep.apk, or change the UI html5 code and repackage it.
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/communicate.jpg)
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/software.jpg)
 
