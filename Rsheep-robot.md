@@ -11,7 +11,7 @@ we can buy all the following material from alibaba or taobao ...
 
 |          |             |  |
 | ------------- |:-------------:| -----:|
-| car chassis    | $27.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/carboard.jpg)  |
+| car chassis,motors,driver | $27.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/carboard.jpg)  |
 | Bracket  | $0.50   |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/fpv.jpg)  |
 |two 9g steering engine| $2.20  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/duoji.jpg)  |
 | phone clamp | $1.60  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/jiazhi.jpg)  |
@@ -19,7 +19,7 @@ we can buy all the following material from alibaba or taobao ...
 | usb change | $1.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/usbchange.jpg)  |
 | abs board |  $0.80 |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/abs.jpg)  |
 | screws  | $0.20  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/ding.jpg)  |
-| MCU hardware | $8.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/hardboard.jpg)  |
+| MCU control board| $8.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/hardboard.jpg)  |
 total:$46.3  
 
 2.design the hardware board:
