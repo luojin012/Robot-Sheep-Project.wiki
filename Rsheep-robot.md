@@ -1,10 +1,10 @@
 ###Let's make a movable telepresence robot：
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_3.jpg)
-
-
 ***
+This robot use smart phone as the brain, so you can do audio/video/data Communicatie remotely with wifi anywhere.
+you can also change its code or add your html5 code into it.
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/communicate.jpg)
-
+***
 1.Material list:
 
 we can buy all the following material from alibaba or taobao ...
