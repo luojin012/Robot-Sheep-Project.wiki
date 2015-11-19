@@ -1,6 +1,7 @@
 ###Let's make a movable telepresence robot：
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_3.jpg)
 
+
 ***
 
 1.Material list:
@@ -18,6 +19,7 @@ we can buy all the following material from alibaba or taobao ...
 | abs board |  $0.80 |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/abs.jpg)  |
 | screws  | $0.20  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/ding.jpg)  |
 | MCU hardware | $8.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/hardboard.jpg)  |
+total:$46.3  
 
 2.design the hardware board:
 
