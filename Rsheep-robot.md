@@ -1,13 +1,13 @@
 ###Let's make a movable telepresence robot：
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_3.jpg)
 ***
-This robot use smart phone as the brain, so you can do audio/video/data Communicatie remotely with wifi anywhere.
-you can also change its code or add your html5 code into it.
+     This robot use smart phone as the brain, so you can do audio/video/data Communicatie remotely with wifi anywhere.
+     you can also change its code or add your html5 code into it.
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/communicate.jpg)
 ***
-1.Material list:
+     1.Material list:
 
-we can buy all the following material from alibaba or taobao ...
+     we can buy all the following material from alibaba or taobao ...
 
 |          |             |  |
 | ------------- |:-------------:| -----:|
@@ -22,20 +22,23 @@ we can buy all the following material from alibaba or taobao ...
 | MCU control board| $8.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/hardboard.jpg)  |
 total:$46.3  
 
-2.design the hardware board:
-Following is the schematic circuit diagram of MCU control board.
-MCU chip:STC12C5AXXX;
-USB to UART chip: FTD311D;
-and you can use Arduino board instead.
+     2.design the hardware board:
+
+     Following is the schematic circuit diagram of MCU control board.
+     MCU chip:STC12C5AXXX;
+     USB to UART chip: FTD311D;
+     and you can use Arduino board instead.
+
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/car_sch.jpg)
 
 3.install the Rsheep.apk, or change the UI html5 code and then repackage it.
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/software.jpg)
 
-telepresence:
-with this RSheep robot,I can play with my daughter remotely in my company everyday noon.
+     telepresence:
+
+     with this RSheep robot,I can play with my daughter remotely in my company everyday noon.
 the Rsheep app and robot source code is here
-[Rsheep app](https://github.com/luojin012/Robot-Sheep-Project)
+     [Rsheep app](https://github.com/luojin012/Robot-Sheep-Project)
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote50.jpg)
