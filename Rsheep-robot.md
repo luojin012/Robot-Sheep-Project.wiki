@@ -23,7 +23,10 @@ we can buy all the following material from alibaba or taobao ...
 total:$46.3  
 
 2.design the hardware board:
-
+Following is the schematic circuit diagram of MCU control board.
+MCU chip:STC12C5AXXX;
+USB to UART chip: FTD311D;
+and you can use Arduino board instead.
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/car_sch.jpg)
 
 3.install the Rsheep.apk, or change the UI html5 code and then repackage it.
