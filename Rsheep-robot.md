@@ -13,7 +13,7 @@ we can buy all the following material from alibaba or taobao ...
 | Bracket  | $0.50   |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/fpv.jpg)  |
 |two 9g steering engine| $2.20  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/duoji.jpg)  |
 | phone clamp | $1.60  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/jiazhi.jpg)  |
-| batteray | $4.30  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/batteray.jpg)  |
+| batteray 7.4V 2200mAH| $4.30  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/batteray.jpg)  |
 | usb change | $1.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/usbchange.jpg)  |
 | abs board |  $0.80 |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/abs.jpg)  |
 | screws  | $0.20  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/ding.jpg)  |
