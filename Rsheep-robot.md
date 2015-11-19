@@ -1,6 +1,8 @@
 ###Let's make a movable telepresence robot：
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_3.jpg)
 
+***
+
 1.Material list:
 
 we can buy all the following material from alibaba or taobao ...
