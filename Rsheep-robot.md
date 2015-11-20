@@ -40,9 +40,9 @@ and you can use Arduino board instead.
 **3.install the Rsheep.apk, or change the UI html5 code and then repack it.**
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/software.jpg)
-*** How to repack Rsheep.apk? **
 
-**get the Apktool from:**  [http://code.google.com/p/android-apktool/](http://code.google.com/p/android-apktool/)
+  If you want to design you own app,the Apktool is needed for you to uncompress and repack the Rsheep.apk.
+get the Apktool from:  [http://code.google.com/p/android-apktool/](http://code.google.com/p/android-apktool/)
 
 |          |             |  |
 | ------------- |:-------------:| -----:|
