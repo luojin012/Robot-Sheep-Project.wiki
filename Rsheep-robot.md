@@ -33,6 +33,8 @@ total:$46.3
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/car_sch.jpg)
 
+![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/Rsheep_car0.jpg)
+
 **3.install the Rsheep.apk, or change the UI html5 code and then repack it.**
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/software.jpg)
