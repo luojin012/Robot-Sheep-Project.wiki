@@ -8,7 +8,7 @@ Communicatie remotely with wifi anywhere.
 you can also change its code or add your html5 code into it.
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/communicate.jpg)
 ***
-1.Material list:
+**1.Material list:**
 
   we can buy all the following material from alibaba or taobao ...
 
@@ -25,7 +25,7 @@ you can also change its code or add your html5 code into it.
 | MCU control board| $8.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/hardboard.jpg)  |
 total:$46.3  
 
- 2.design the hardware board:
+** 2.design the hardware board:**
 
   Following is the schematic circuit diagram of MCU control board.
 
@@ -37,9 +37,40 @@ and you can use Arduino board instead.
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/car_sch.jpg)
 
-3.install the Rsheep.apk, or change the UI html5 code and then repackage it.
+**3.install the Rsheep.apk, or change the UI html5 code and then repack it.**
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/software.jpg)
+*** How to repack Rsheep.apk? **
+
+**get the Apktool from:**  [http://code.google.com/p/android-apktool/](http://code.google.com/p/android-apktool/)
+
+|          |             |  |
+| ------------- |:-------------:| -----:|
+|Uncompress|	 apktool d file.apk||
+|Modify Files| Modify desired values, drawables etc||
+|Repackage to Apk| apktool b foldername new_akp.apk||
+|Sign the Repackaged Apk|jarsigner -verbose -keystore my-release-key.keystore ./HelloWorld/dist/HelloWorld.apk alias_name OR java -jar signapk.jar certificate.pem key.pk8 app.apk  app-signed.apk||
+
+Modified Apk needs to be signed.
+In order to sign the modified Apk, use jarsigner or Signapk
+
+**Jarsigner **(Asuming you have the keystore)
+Use Jarsigner with java 1.6 and not 1.7
+Issues with jar signer check below
+Check the Jarsigner differences in java 1.6 and 1.7
+
+**SignApk**
+Generating keys for Signapk
+http://android-dls.com/wiki/index.php?title=Generating_Keys
+
+For Clear implementation, refer   
+http://akashkhaitan.soulastral.com/android/unpackingandrepackingapk   
+http://blog.apkudo.com/2012/10/16/reverse-engineering-android-disassembling-hello-world/    
+http://forum.xda-developers.com/showthread.php?t=1466100     
+http://madteam.co/news/2011/10/how-to-use-apktool/    
+
+
+
 
 telepresence:
  with this RSheep robot,I can play with my daughter remotely in my company
