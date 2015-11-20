@@ -76,4 +76,5 @@ everyday noon.the Rsheep app and robot source code is here
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/remote50.jpg)
 
-now, enjoy yourself!`(*∩_∩*)′
+I hope this can help you, if you have any question please contact me with niujl123@sina.com.  
+ enjoy yourself!`(*∩_∩*)′
