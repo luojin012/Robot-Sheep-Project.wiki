@@ -25,7 +25,7 @@ you can also change its code or add your html5 code into it.
 | MCU control board| $8.00  |![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/hardboard.jpg)  |
 total:$46.3  
 
-** 2.design the hardware board:**
+**2.MCU control board:**
 
   Following is the schematic circuit diagram of MCU control board.
 
@@ -33,6 +33,7 @@ MCU chip:STC12C5AXXX;
 
 USB to UART chip: FTD311D;
 
+here is the source code :[Rsheep app](https://github.com/luojin012/Robot-Sheep-Project)       
 and you can use Arduino board instead.
 
 ![](https://github.com/luojin012/Robot-Sheep-Project/blob/master/doc/car_sch.jpg)
